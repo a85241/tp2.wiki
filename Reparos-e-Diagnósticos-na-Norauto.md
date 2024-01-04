@@ -2,8 +2,6 @@
 
 Na Norauto, oferecemos uma variedade de serviços de reparos e diagnósticos para garantir que seu veículo funcione de maneira eficiente e segura. Nossos técnicos qualificados estão prontos para diagnosticar problemas e realizar reparos com qualidade. Abaixo estão alguns dos principais serviços oferecidos nesta categoria:
 
-![Oficina](https://s1.medias-norauto.pt/visuals/mobile/pt/2022-2023/services/shp-diagnosticos-especializados.jpg)
-
 ## Diagnóstico de Problemas Mecânicos
 
 Nossa equipe utiliza tecnologia avançada para identificar e diagnosticar problemas mecânicos em seu veículo. Isso inclui:
@@ -39,3 +37,5 @@ Um sistema de direção e suspensão em boas condições é vital para o confort
 Agende serviços de reparo e diagnóstico facilmente através do nosso site ou entre em contato conosco para marcar uma consulta.
 
 Na Norauto, estamos comprometidos em fornecer serviços de alta qualidade para manter seu veículo em excelente estado de funcionamento.
+
+![Oficina](https://s1.medias-norauto.pt/visuals/mobile/pt/2022-2023/services/shp-diagnosticos-especializados.jpg)
