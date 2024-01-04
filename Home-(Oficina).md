@@ -36,9 +36,7 @@ A Norauto é uma oficina automotiva que oferece uma variedade de serviços para 
 
 ## Recursos Adicionais
 
-- [Perguntas Frequentes](faq.md)
 - [Dicas de Manutenção](tips.md)
-- [Blog](blog.md)
 
 ## Contato
 
